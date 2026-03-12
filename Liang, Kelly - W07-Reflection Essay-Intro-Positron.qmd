@@ -1,0 +1,150 @@
+---
+title: "W07-Reflection Essay-Introduction to Positron"
+author: "Kelly Liang"
+date: '`r format(Sys.time())`'
+format: 
+  html: 
+    theme: darkly
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+```{r}
+#install.packages("kableExtra")
+library(tidyverse)
+library(knitr)
+library(kableExtra)
+```
+
+# Prompt 1: Download and Install Positron {#sec-install}
+
+## The Installation Process
+
+Installing Positron was straightforward. The steps I followed are summarized below:
+
+1.  Navigate to the [Positron GitHub releases page](https://github.com/posit-dev/positron/releases)
+2.  Download the installer for your operating system
+3.  Run the installer and follow the on-screen prompts
+4.  Launch Positron (detects existing R and Python installations automatically)
+
+## Following the Video Activities
+
+Following the activities in the Step 1 and Step 3 videos, I practiced:
+
+-   Opening and navigating the **Explorer pane** (file browser)
+-   Running R code in the **Console**
+-   Viewing data frames in the built-in **Data Viewer**
+-   Rendering a `.qmd` file to HTML
+
+# Prompt 2: Positron vs. RStudio {#sec-comparison}
+
+## Side-by-Side Feature Comparison
+
+::: panel-tabset
+### Positron Strengths
+
+| Feature | Description |
+|------------------------------------|------------------------------------|
+| Multi-language support | Seamlessly switch between R and Python in the same session |
+| VS Code foundation | Access thousands of VS Code extensions |
+| Modern UI | Cleaner, more customizable interface with themes |
+| Performance | Faster startup and rendering on large projects |
+| Git integration | Built-in source control panel with visual diff |
+| Terminal | Integrated, feature-rich terminal with multiple panes |
+
+### RStudio Strengths
+
+| Feature                    | Description                                   |
+|------------------------------------|------------------------------------|
+| Mature ecosystem           | Years of polish and community support         |
+| Shiny integration          | First-class support for Shiny app development |
+| R-centric workflow         | Everything optimized for R out of the box     |
+| Documentation              | Extensive tutorials and help resources        |
+| Sweave / R Markdown legacy | Long history with literate coding formats     |
+:::
+
+Overall, I liked Positron more than RStudio. It has a cleaner UI design, and feels easier to use than RStudio.
+
+# Prompt 3: Using AI Inside Positron {#sec-ai}
+
+## Prompt 3.1 — Available AI Tools in PositronFree AI Tools {#sec-ai-tools}
+
+**GitHub Copilot (Free with Education Account)**
+
+:   The most powerful option for students. Provides inline code suggestions, natural language code generation, and an interactive chat panel. Free via GitHub Education.
+
+**Continue.dev**
+
+:   An open-source AI coding assistant that connects to free models (via Ollama for local inference, or free-tier APIs like Groq). Offers chat and inline suggestions with no subscription required.
+
+### Paid AI Tools
+
+**GitHub Copilot (Pro/Business)**
+
+:   The paid tier (\$10–\$19/month) unlocks higher usage limits, GPT-4o and Claude integration in Copilot Chat, and enterprise security features.
+
+**Amazon CodeWhisperer / AWS Q**
+
+:   AWS's AI coding assistant, integrated via the AWS Toolkit extension. Free tier available; enterprise plans for teams.
+
+## Prompt 3.2 — AI Tools I Set Up and Found Beneficial {#sec-ai-setup}
+
+### Tools I Installed
+
+::: panel-tabset
+#### GitHub Copilot
+
+I set up GitHub Copilot through the following steps:
+
+1.  Applied for [GitHub Education](https://education.github.com/students) with my university email
+2.  Once approved, activated Copilot in GitHub settings
+3.  Installed the **GitHub Copilot** extension in Positron
+4.  Signed in with my GitHub account
+
+Copilot works seamlessly inside `.qmd` files, and it suggests R code blocks, completes function arguments, and even drafts prose in markdown sections.
+
+#### Copilot Chat
+
+Beyond inline suggestions, I regularly use **Copilot Chat** (the chat panel) to:
+
+-   Explain error messages in plain English
+-   Generate boilerplate (YAML headers, ggplot themes, etc.)
+-   Ask questions about R packages I'm unfamiliar with
+:::
+
+### Which Tools I Found Most Beneficial
+
+::: callout-tip
+## My Top Pick: GitHub Copilot
+
+For day-to-day coding, **GitHub Copilot** is the best selection for me, and it's free.
+:::
+
+## Prompt 3.3 — GitHub Copilot Education Account {#sec-copilot-edu}
+
+### Applying for GitHub Education
+
+The application process for GitHub Copilot through GitHub Education involves:
+
+1.  Go to [education.github.com/students](https://education.github.com/students)
+2.  Click **"Join GitHub Education"**
+3.  Verify your student status using:
+    -   A school-issued email address, **or**
+    -   Upload proof of enrollment (student ID, official/unofficial transcript)
+4.  Wait for approval (typically 1–7 days)
+
+![](images/paste-1.png)
+
+### Is Copilot Helpful or Distracting?
+
+**Where Copilot is helpful:**
+
+-   **Boilerplate and scaffolding** — setting up a new `.qmd` document, writing a `ggplot2` theme, or structuring a new function. Copilot handles repetitive structure so I can focus on logic.
+-   **Learning new packages** — when I encounter an unfamiliar function, Copilot's suggestions often model correct usage, supplementing documentation.
+-   **Error explanation** — pasting an error into Copilot Chat and asking "what does this mean?" is faster than searching Stack Overflow for many common errors.
